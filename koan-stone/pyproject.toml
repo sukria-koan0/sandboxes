@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "koan-stone"
+version = "0.1.0"
+description = "A decision journal with spaced revisitation"
+requires-python = ">=3.10"
+
+[project.scripts]
+stone = "koan_stone.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
